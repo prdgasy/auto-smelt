@@ -1,0 +1,26 @@
+{
+  "name": "Auto Smelt",
+  "version": "2.0.0",
+  "description": "A pack created with Sandstone",
+  "type": "module",
+  "module": "src/index.ts",
+  "scripts": {
+    "dev:watch": "sand watch",
+    "dev:build": "sand build",
+    "setup": "bun i",
+    "buildall": "sand build && bun scripts/pack.png.ts && bun scripts/export.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "sandstone-cli": "^2.6.9"
+  },
+  "dependencies": {
+    "sandstone": "~1.2.36"
+  },
+  "trustedDependencies": [
+    "@parcel/watcher"
+  ]
+}
